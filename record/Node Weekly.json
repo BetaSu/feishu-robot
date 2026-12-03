@@ -207,5 +207,6 @@
 	"Node 27's first alpha brings breaking changes Thu, 5 Nov 2026 00:00:00 +0000": 1,
 	"22 Node, Bun and Deno stacks benchmarked Thu, 12 Nov 2026 00:00:00 +0000": 1,
 	"Time-travel debugging for Node Thu, 19 Nov 2026 00:00:00 +0000": 1,
-	"node:sqlite marked stable Thu, 26 Nov 2026 00:00:00 +0000": 1
+	"node:sqlite marked stable Thu, 26 Nov 2026 00:00:00 +0000": 1,
+	"Why Node's event loop monitor can miss a 3-second stall Thu, 3 Dec 2026 00:00:00 +0000": 1
 }
